@@ -118,6 +118,7 @@ ul.task-list input[type="checkbox"] {
 
 .bio-section {
   --bio-accent: var(--global-theme-color);
+  margin-bottom: 0.25rem;
 
   &--research {
     --bio-accent: #2f7fe0;
@@ -130,6 +131,24 @@ ul.task-list input[type="checkbox"] {
   &--papers {
     --bio-accent: #8e5cd9;
   }
+}
+
+html[data-theme="dark"] .bio-section {
+  &--research {
+    --bio-accent: #6cb2f7;
+  }
+
+  &--life {
+    --bio-accent: #f0b25a;
+  }
+
+  &--papers {
+    --bio-accent: #b596ef;
+  }
+}
+
+.bio-section + p {
+  margin-top: 1.25rem;
 }
 
 .bio-title {
