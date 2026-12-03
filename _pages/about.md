@@ -6,7 +6,7 @@ subtitle: <a href='https://www.sysu.edu.cn/'>中山大学</a>.
 
 profile:
   align: right
-  image: personal_introduce3.jpg
+  image: personal_introduce4.jpg
   image_circular: false # crops the image to make it circular
   more_info: |
     <div class="info-line"><i class="fa-solid fa-user"></i><span>Zihuang（yzz）</span></div>
