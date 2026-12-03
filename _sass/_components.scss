@@ -60,12 +60,36 @@ ul.task-list input[type="checkbox"] {
 
   .more-info {
     margin-bottom: 5px;
-    margin-top: 5px;
-    font-family: monospace;
+    margin-top: 8px;
+    font-size: 0.9rem;
+    line-height: 1.7;
 
     p {
       display: inline-block;
       margin: 0;
+    }
+
+    .info-line {
+      display: flex;
+      align-items: baseline;
+      gap: 0.45rem;
+
+      i {
+        flex-shrink: 0;
+        width: 1rem;
+        text-align: center;
+        font-size: 0.85rem;
+        color: var(--global-theme-color);
+      }
+
+      a {
+        color: inherit;
+        border-bottom: none;
+
+        &:hover {
+          color: var(--global-theme-color);
+        }
+      }
     }
   }
 }
@@ -86,6 +110,64 @@ ul.task-list input[type="checkbox"] {
       p {
         display: block;
       }
+    }
+  }
+}
+
+// About page biography
+
+.bio-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 1.8rem 0 0.8rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+
+  i {
+    color: var(--global-theme-color);
+    font-size: 0.95rem;
+  }
+}
+
+.bio-list {
+  margin-bottom: 0.5rem;
+
+  li {
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+    padding: 0.15rem 0;
+    line-height: 1.6;
+
+    i {
+      flex-shrink: 0;
+      width: 1.1rem;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--global-theme-color);
+    }
+  }
+}
+
+.bio-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.8rem;
+
+  span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.25rem 0.7rem;
+    font-size: 0.85rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 999px;
+    background-color: var(--global-card-bg-color);
+
+    i {
+      color: var(--global-theme-color);
     }
   }
 }
