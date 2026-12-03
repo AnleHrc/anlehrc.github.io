@@ -116,6 +116,22 @@ ul.task-list input[type="checkbox"] {
 
 // About page biography
 
+.bio-section {
+  --bio-accent: var(--global-theme-color);
+
+  &--research {
+    --bio-accent: #2f7fe0;
+  }
+
+  &--life {
+    --bio-accent: #e0891f;
+  }
+
+  &--papers {
+    --bio-accent: #8e5cd9;
+  }
+}
+
 .bio-title {
   display: flex;
   align-items: center;
@@ -125,7 +141,7 @@ ul.task-list input[type="checkbox"] {
   font-weight: 600;
 
   i {
-    color: var(--global-theme-color);
+    color: var(--bio-accent, var(--global-theme-color));
     font-size: 0.95rem;
   }
 }
@@ -145,7 +161,7 @@ ul.task-list input[type="checkbox"] {
       width: 1.1rem;
       text-align: center;
       font-size: 0.85rem;
-      color: var(--global-theme-color);
+      color: var(--bio-accent, var(--global-theme-color));
     }
   }
 }
@@ -167,8 +183,19 @@ ul.task-list input[type="checkbox"] {
     background-color: var(--global-card-bg-color);
 
     i {
-      color: var(--global-theme-color);
+      color: var(--bio-accent, var(--global-theme-color));
     }
+  }
+}
+
+.bio-award {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  margin-top: 0.6rem;
+
+  i {
+    color: #d9a206;
   }
 }
 
