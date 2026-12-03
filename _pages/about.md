@@ -64,6 +64,6 @@ latest_posts:
 
 <section class="bio-section bio-section--papers">
 <h3 class="bio-title"><i class="fa-solid fa-graduation-cap"></i> 学术成果</h3>
-<p>硕士期间已发表 SCI 论文四篇（第一作者），二作/三作三篇，另参与发表中文期刊论文一篇，专利两项。本科到硕士主要就读于计算机科学与电子信息专业，研究内容主要是用 AI 解决气象预报中的问题。</p>
+<p>硕士期间已发表 SCI 论文四篇（第一作者），二作/三作两篇，专利两项。本科到硕士主要就读于计算机科学与电子信息专业，研究内容主要是用 AI 解决气象预报中的问题。</p>
 <p class="bio-award"><i class="fa-solid fa-trophy"></i><span>2023 届 MathorCup 数学建模挑战赛 · 二等奖</span></p>
 </section>
